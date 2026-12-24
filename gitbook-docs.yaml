@@ -23,3 +23,4 @@ site:
       key: external-link-2
       title: Full docs
       url: https://ygllc.gitbook.io/mymileage
+      draft: true
