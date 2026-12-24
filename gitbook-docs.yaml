@@ -20,8 +20,3 @@ site:
       title: Full docs
       url: https://ygllc.gitbook.io/mymileage
       draft: true
-    - type: external-link
-      key: external-link-2
-      title: Full docs
-      url: https://ygllc.gitbook.io/mymileage
-      draft: true
