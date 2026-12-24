@@ -2,10 +2,20 @@ $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: Home
   structure:
-    - type: space
-      key: space-1
+    - type: section
+      key: section-1
       title: Home
-      path: docs
+      path: home
       default: true
-      content:
-        directory: /
+      children:
+        - type: space
+          key: space-1
+          title: Home
+          path: docs
+          default: true
+          content:
+            directory: /
+    - type: external-link
+      key: external-link-1
+      title: Full docs
+      url: https://ygllc.gitbook.io/mymileage
