@@ -15,3 +15,10 @@ site:
           default: true
           content:
             directory: /
+    - type: external-link
+      key: external-link-1
+      title: MyMileage
+      description: Go to the MyMileage website
+      icon: car
+      url: https://ygllc.gitbook.io/mymileage
+      draft: true
