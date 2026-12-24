@@ -21,3 +21,7 @@ It is built for people who want mileage records to stay simple and easy to revie
 * A focused tracking experience
 * Clear mileage logging
 * A simple way to review your records
+
+{% content-ref url="https://app.gitbook.com/s/T71T55EY5U3LFheXpxPc/" %}
+[MyMileage](https://app.gitbook.com/s/T71T55EY5U3LFheXpxPc/)
+{% endcontent-ref %}

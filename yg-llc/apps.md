@@ -4,13 +4,7 @@ description: Explore YG LLC apps built for smarter tracking and clearer routines
 
 # Apps
 
-## Apps
-
-YG LLC builds practical apps for everyday tracking.
-
-Each product stays focused on one job and keeps the experience simple.
-
-### MyMileage
+### [MyMileage](https://ygllc.gitbook.io/mymileage)
 
 **Your smart vehicle mileage tracker.**
 
@@ -22,7 +16,7 @@ It fits people who want a cleaner way to track trips and vehicle usage.
 * Keep records easier to review
 * Stay organized with less friction
 
-### Fetal Kick
+### [Fetal Kick](https://ygllc.gitbook.io/fetalkick)
 
 **The next-gen kick counter.**
 

@@ -4,12 +4,6 @@ description: Start here for product guidance and app documentation.
 
 # Docs
 
-## Docs
-
-Start here for product guidance and app documentation.
-
-Use this hub to find product overviews and app-specific pages fast.
-
 ### Start here
 
 1. Review the [Apps](../apps.md) page.
