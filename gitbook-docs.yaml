@@ -21,11 +21,9 @@ site:
       description: Go to the MyMileage website
       icon: car
       url: https://ygllc.gitbook.io/mymileage
-      draft: true
     - type: external-link
       key: external-link-2
       title: Fetal Kick
       description: Go to the Fetal Kick website
       icon: baby
       url: https://ygllc.gitbook.io/fetalkick
-      draft: true
